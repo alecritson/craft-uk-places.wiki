@@ -1,0 +1,227 @@
+## Limit by country
+Simply put a list of countries you want to limit the select to in the `countries` input, **this should be comma (`,`) dilimited**.
+
+A list of countries and how they should be entered are:
+
+- `Scotland`
+- `Northern Ireland`
+- `England`
+- `Guernsey`
+- `Isle of Man`
+- `Jersey`
+- `Wales`
+
+### Limit by region
+Simply put a list of regions you want to limit the select to in the input settings, **this should be comma (`,`) dilimited.
+
+A list of regions and how they should be entered are:
+
+- `Aberdeen City`
+- `Aberdeenshire`
+- `Angus`
+- `Antrim`
+- `Ards`
+- `Argyll and Bute`
+- `Ballymena`
+- `Ballymoney`
+- `Banbridge`
+- `Barnsley`
+- `Bath and North East Somerset`
+- `Bedford Borough`
+- `Belfast`
+- `Birmingham`
+- `Blackburn with Darwen`
+- `Blackpool`
+- `Blaenau Gwent`
+- `Bolton`
+- `Bournemouth`
+- `Bracknell Forest`
+- `Bradford`
+- `Bridgend`
+- `Brighton and Hove`
+- `Buckingham`
+- `Buckinghamshire`
+- `Bury`
+- `Caerphilly`
+- `Calderdale`
+- `Cambridgeshire`
+- `Cardiff`
+- `Carmarthenshire`
+- `Carrickfergus`
+- `Castlereagh`
+- `Central Bedfordshire`
+- `Ceredigion`
+- `Cheshire East`
+- `Cheshire West and Chester`
+- `City of Bristol`
+- `City of Edinburgh`
+- `City of Kingston-upon-Hull`
+- `City of London`
+- `Clackmannanshire`
+- `Coleraine`
+- `Conwy`
+- `Cookstown`
+- `Cornwall`
+- `County Armagh`
+- `County Durham`
+- `County Fermanagh`
+- `County of Herefordshire`
+- `Coventry`
+- `Craigavon`
+- `Cumbria`
+- `Darlington`
+- `Denbighshire`
+- `Derby`
+- `Derbyshire`
+- `Derry`
+- `Devon`
+- `Doncaster`
+- `Dorset`
+- `Down`
+- `Dudley`
+- `Dumfries and Galloway`
+- `Dundee City`
+- `Dungannon`
+- `East Ayrshire`
+- `East Dunbartonshire`
+- `East Lothian`
+- `East Renfrewshire`
+- `East Riding of Yorkshire`
+- `East Sussex`
+- `Eilean Siar`
+- `Essex`
+- `Falkirk`
+- `Fife`
+- `Flintshire`
+- `Gateshead`
+- `Glasgow City`
+- `Gloucestershire`
+- `Greater London`
+- `Greater Manchester`
+- `Guernsey`
+- `Gwynedd`
+- `Halton`
+- `Hampshire`
+- `Hartlepool`
+- `Hertford`
+- `Hertfordshire`
+- `Highland`
+- `Inverclyde`
+- `Inverness-shire`
+- `IOM`
+- `Isle of Anglesey`
+- `Isle Of Wight`
+- `Isles Of Scilly`
+- `Jersey`
+- `Kent`
+- `Kirklees`
+- `Knowsley`
+- `Lancashire`
+- `Larne`
+- `Leeds`
+- `Leicester`
+- `Leicestershire`
+- `Limavady`
+- `Lincolnshire`
+- `Lisburn`
+- `Liverpool`
+- `London`
+- `Luton`
+- `Magherafelt`
+- `Medway`
+- `Merthyr Tydfil`
+- `Middlesbrough`
+- `Midlothian`
+- `Milton Keynes`
+- `Monmouthshire`
+- `Moray`
+- `Moyle`
+- `Neath Port Talbot`
+- `Newcastle Upon Tyne`
+- `Newport`
+- `Newry and Mourne`
+- `Newtownabbey`
+- `Norfolk`
+- `North Ayrshire`
+- `North Down`
+- `North East Lincolnshire`
+- `North Lanarkshire`
+- `North Lincolnshire`
+- `North Somerset`
+- `North Tyneside`
+- `North Yorkshire`
+- `Northamptonshire`
+- `Northumberland`
+- `Nottingham`
+- `Nottinghamshire`
+- `Oldham`
+- `Omagh`
+- `Orkney Islands`
+- `Oxfordshire`
+- `Pembrokeshire`
+- `Perth and Kinross`
+- `Peterborough`
+- `Plymouth`
+- `Poole`
+- `Portsmouth`
+- `Powys`
+- `Reading`
+- `Redcar and Cleveland`
+- `Renfrewshire`
+- `Rhondda Cynon Taff`
+- `Rochdale`
+- `Rotherham`
+- `Rutland`
+- `Salford`
+- `Sandwell`
+- `Sefton`
+- `Sheffield`
+- `Shetland Islands`
+- `Shropshire`
+- `Slough`
+- `Solihull`
+- `Somerset`
+- `South Ayrshire`
+- `South Gloucestershire`
+- `South Lanarkshire`
+- `South Tyneside`
+- `Southampton`
+- `Southend-on-Sea`
+- `St Helens`
+- `Staffordshire`
+- `Stirling`
+- `Stockport`
+- `Stockton-on-Tees`
+- `Stoke-on-Trent`
+- `Strabane`
+- `Suffolk`
+- `Sunderland`
+- `Surrey`
+- `Swansea`
+- `Swindon`
+- `Tameside`
+- `Telford and Wrekin`
+- `The Scottish Borders`
+- `The Vale of Glamorgan`
+- `Thurrock`
+- `Torbay`
+- `Torfaen`
+- `Trafford`
+- `Wakefield`
+- `Walsall`
+- `Warrington`
+- `Warwickshire`
+- `West Berkshire`
+- `West Dunbartonshire`
+- `West Lothian`
+- `West Sussex`
+- `Wigan`
+- `Wiltshire`
+- `Windsor and Maidenhead`
+- `Wirral`
+- `Wokingham`
+- `Wolverhampton`
+- `Worcester`
+- `Worcestershire`
+- `Wrexham`
+- `York`
